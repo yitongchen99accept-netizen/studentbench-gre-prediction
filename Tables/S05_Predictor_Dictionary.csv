@@ -1,0 +1,30 @@
+﻿Predictor,First model,Availability
+pretest_score_points,M0,Pretest/design
+instrument_id,M0,Pretest/design
+assessment_form_order,M0,Pretest/design
+student_messages,M1,Early causal prefix
+tutor_messages,M1,Early causal prefix
+student_words,M1,Early causal prefix
+tutor_words,M1,Early causal prefix
+mean_student_words,M1,Early causal prefix
+mean_tutor_words,M1,Early causal prefix
+student_question_fraction,M1,Early causal prefix
+tutor_question_fraction,M1,Early causal prefix
+practice_shown,M1,Early causal prefix
+answer_submissions,M1,Early causal prefix
+distinct_practice_answered,M1,Early causal prefix
+first_attempt_accuracy,M1,Early causal prefix
+submission_accuracy,M1,Early causal prefix
+tutor_latency_median_ms,M1,Early causal prefix
+student_reply_delay_median_s,M1,Early causal prefix
+interaction_events,M1,Early causal prefix
+student_text,M2,Student-only TF-IDF fit within the training fold
+transition_student_to_tutor,M3,Early causal prefix
+transition_tutor_to_student,M3,Early causal prefix
+transition_student_to_student,M3,Early causal prefix
+transition_tutor_to_tutor,M3,Early causal prefix
+concept_switches,M3,Early causal prefix
+correct_early,M3,Early causal prefix
+correct_late,M3,Early causal prefix
+practice_first_vs_second_half_change,M3,Early causal prefix
+message_first_vs_second_half_change,M3,Early causal prefix

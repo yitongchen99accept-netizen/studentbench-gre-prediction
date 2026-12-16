@@ -1,0 +1,13 @@
+﻿Audit target,Status,Evidence
+Data release / cohort,PASS (scoped),"Pinned 35,498 empirical files; 2,139 AI sessions; 8,556 window rows"
+Assessment scoring,PASS (scoped),"115,506 item responses and 4,278 totals independently reconciled"
+Prediction pipeline,PASS (current environment),16 fixed + 224 held-out-preset Ridge fits rerun on real data
+Numerical replay,PASS (current environment),"41,072 old/new prediction records agreed field by field"
+Clean Python environment,PASS (recorded execution),New Python environment and official dataset retrieval recorded
+Independent other computer,Author reported,Successful separate-computer replication; independent log not reproduced here
+Archived algorithm comparisons,NOT REFITTED in clean replay,96 conditions retained and independently rescored
+Archived sensitivity models,NOT REFITTED in clean replay,78 conditions retained as historical evidence
+Source-paper strict core,FAIL,"191 / 27,470 original-paper core numerical checks outside original tolerances"
+Source-paper strict robustness,FAIL,"9 / 4,715 source-paper checks outside historical tolerances"
+Reference provenance / external sample,UNRESOLVED,Historical reference runtime unavailable; no new external cohort
+Participant independence / API exposure,UNRESOLVED,No unique-person linkage; incomplete per-call API settings; two workflow exceptions

@@ -1,0 +1,21 @@
+﻿Scenario,Test n,M0,M1,M2,M3
+within_gre_quant_5min,228,3.047,3.089,3.084,3.087
+within_gre_quant_10min,228,3.047,3.061,3.082,3.125
+within_gre_quant_20min,228,3.047,3.047,3.029,3.033
+within_gre_quant_30min,228,3.047,3.066,3.045,3.072
+within_gre_verbal_5min,200,3.092,3.159,3.134,3.120
+within_gre_verbal_10min,200,3.092,3.154,3.136,3.237
+within_gre_verbal_20min,200,3.092,3.076,3.079,3.034
+within_gre_verbal_30min,200,3.092,3.061,3.062,3.062
+independently_fitted_gain_30min,428,3.071,3.107,—,—
+relaxed_timestamp_30min,428,3.065,3.095,3.089,3.106
+first_5_student_messages,428,3.065,3.106,3.091,3.092
+first_10_student_messages,428,3.065,3.057,3.048,3.049
+first_20_student_messages,428,3.065,3.019,3.012,3.017
+known_repeats_removed_30min,397,3.017,3.056,3.049,3.067
+at_least_1_answer_30min,426,3.051,3.075,3.065,3.086
+at_least_3_student_messages_30min,399,3.099,3.134,3.127,3.148
+both_activity_thresholds_30min,399,3.099,3.139,3.126,3.146
+winsor_robust_scaling_30min,428,3.062,3.099,3.096,3.115
+IRT_gre_quant_30min,228,0.509,0.513,0.508,0.516
+IRT_gre_verbal_30min,200,0.525,0.514,0.516,0.516

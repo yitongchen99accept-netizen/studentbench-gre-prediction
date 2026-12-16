@@ -1,0 +1,9 @@
+﻿Prompt version,Stage,Main refs,Scope,Bytes
+gre.quant.plan.lean.v3,lesson_plan,1139,main cohort,6764
+gre.quant.plan.max.v3,lesson_plan,0,separate prompt research only,14819
+gre.quant.plan.mid.v3,lesson_plan,0,separate prompt research only,9421
+gre.quant.tutor.lean.v3,tutor,1139,main cohort,3060
+gre.quant.tutor.max.v3,tutor,0,separate prompt research only,7559
+gre.quant.tutor.mid.v3,tutor,0,separate prompt research only,5140
+gre.verbal.plan.lean.v2,lesson_plan,1000,main cohort,5917
+gre.verbal.tutor.lean.v2,tutor,1000,main cohort,2912

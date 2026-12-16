@@ -1,0 +1,12 @@
+﻿Group (30 min),Model,n sessions,Coverage % [95% CI],Width (points),Width / 27 (%),CI basis
+Fixed test: all sessions,M0,428,"90.0 [86.7, 92.5]",12.64,46.8,Wilson
+Fixed test: all sessions,M3,428,"91.6 [88.6, 93.9]",12.91,47.8,Wilson
+Unseen presets: session weighted,M0,2139,"89.9 [88.5, 91.1]",13.00,48.2,Wilson
+Unseen presets: session weighted,M3,2139,"89.3 [87.9, 90.5]",12.97,48.0,Wilson
+Unseen presets: GRE Quantitative,M3,1139,"87.5 [85.5, 89.3]",12.68,47.0,Wilson
+Unseen presets: GRE Verbal,M3,1000,"91.3 [89.4, 92.9]",13.30,49.3,Wilson
+Quant / gemma-4-31b-high,M3,87,"79.3 [69.6, 86.5]",12.59,46.6,Wilson
+Quant / opus-5-high,M3,75,"80.0 [69.6, 87.5]",12.66,46.9,Wilson
+Quant / gemini-3.5-flash-low,M3,97,"82.5 [73.7, 88.8]",12.57,46.6,Wilson
+Unseen presets: equal-preset macro,M0,2139,"90.0 [87.7, 92.0]",12.98,48.1,Preset-cluster percentile
+Unseen presets: equal-preset macro,M3,2139,"89.6 [87.7, 91.4]",12.95,48.0,Preset-cluster percentile

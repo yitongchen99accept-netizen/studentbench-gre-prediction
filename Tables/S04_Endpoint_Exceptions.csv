@@ -1,0 +1,4 @@
+﻿Assigned preset,Observed endpoint,Request type,Plan usage,Calls,Sessions
+gemini-3.1-pro-high,gemma-4-31b-it,lesson_plan,other_used_during_tutoring,1,1
+gemini-3.1-pro-high,gemma-4-31b-it,practice_problem_generation,not_applicable,4,1
+gemma-4-31b-high,gpt-5.4-mini,lesson_plan,other_used_during_tutoring,1,1

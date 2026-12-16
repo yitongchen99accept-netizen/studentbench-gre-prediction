@@ -1,0 +1,5 @@
+﻿Minute,Sessions,Truncated,Fraction %,Max tokens,Embedding dimensions
+5,2139,1,0.0,256,384
+10,2139,22,1.0,256,384
+20,2139,182,8.5,256,384
+30,2139,450,21.0,256,384

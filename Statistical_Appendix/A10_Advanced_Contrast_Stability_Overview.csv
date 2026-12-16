@@ -1,0 +1,26 @@
+interval_stream,grouping,group,n_contrasts,pointwise_beneficial,pointwise_worse,interval_includes_zero,multiplicity_adjusted,selection_of_winners
+original_2000,all,all,80,1,15,64,False,False
+original_2000,window_minutes,5,20,0,3,17,False,False
+original_2000,window_minutes,10,20,0,6,14,False,False
+original_2000,window_minutes,20,20,1,3,16,False,False
+original_2000,window_minutes,30,20,0,3,17,False,False
+original_2000,family,CatBoost,20,0,3,17,False,False
+original_2000,family,ElasticNet,20,0,5,15,False,False
+original_2000,family,LightGBM,20,1,2,17,False,False
+original_2000,family,Ridge,20,0,5,15,False,False
+original_2000,model_vs_reference,M1_behavior minus M0_baseline,16,0,0,16,False,False
+original_2000,model_vs_reference,M2_student_text minus M1_behavior,32,0,13,19,False,False
+original_2000,model_vs_reference,M3_sequence minus M2_student_text,32,1,2,29,False,False
+new_5000,all,all,112,1,34,77,False,False
+new_5000,window_minutes,5,28,0,8,20,False,False
+new_5000,window_minutes,10,28,0,13,15,False,False
+new_5000,window_minutes,20,28,1,6,21,False,False
+new_5000,window_minutes,30,28,0,7,21,False,False
+new_5000,family,CatBoost,28,0,10,18,False,False
+new_5000,family,ElasticNet,28,0,10,18,False,False
+new_5000,family,LightGBM,28,1,4,23,False,False
+new_5000,family,Ridge,28,0,10,18,False,False
+new_5000,model_vs_reference,M1_behavior minus M0_baseline,16,0,1,15,False,False
+new_5000,model_vs_reference,M2_student_text minus M1_behavior,32,0,14,18,False,False
+new_5000,model_vs_reference,M3_sequence minus M0_baseline,32,0,17,15,False,False
+new_5000,model_vs_reference,M3_sequence minus M2_student_text,32,1,2,29,False,False

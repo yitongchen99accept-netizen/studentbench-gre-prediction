@@ -1,0 +1,5 @@
+window_minutes,n_real_sessions,truncated_texts,truncated_fraction,max_seq_length,dimension,model,revision
+5,2139,1,0.0004675081813931744,256,384,sentence-transformers/all-MiniLM-L6-v2,1110a243fdf4706b3f48f1d95db1a4f5529b4d41
+10,2139,22,0.010285179990649837,256,384,sentence-transformers/all-MiniLM-L6-v2,1110a243fdf4706b3f48f1d95db1a4f5529b4d41
+20,2139,182,0.08508648901355774,256,384,sentence-transformers/all-MiniLM-L6-v2,1110a243fdf4706b3f48f1d95db1a4f5529b4d41
+30,2139,450,0.21037868162692847,256,384,sentence-transformers/all-MiniLM-L6-v2,1110a243fdf4706b3f48f1d95db1a4f5529b4d41

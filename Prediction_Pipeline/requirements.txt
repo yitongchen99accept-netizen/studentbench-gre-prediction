@@ -1,0 +1,14 @@
+# Python 3.12+ recommended (StudentBench official reproduction target)
+huggingface_hub>=0.30,<2.0
+pandas>=2.2,<4.0
+numpy>=1.26,<3.0
+scikit-learn>=1.5,<2.0
+scipy>=1.12,<2.0
+matplotlib>=3.8,<4.0
+joblib>=1.3,<2.0
+# Required for the completed advanced comparison; use requirements.lock.txt for exact reproduction.
+lightgbm>=4.0,<5.0
+catboost>=1.2,<2.0
+sentence-transformers>=3.0,<7.0
+PyMuPDF>=1.28,<2.0
+# SHAP is deliberately not required: the prespecified stable-improvement gate was unmet.

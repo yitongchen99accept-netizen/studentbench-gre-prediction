@@ -1,0 +1,15 @@
+﻿Released preset,Provider,Endpoint,Reasoning label,Quant n,Verbal n,Total n
+gemini-3.1-pro-high,gemini,gemini-3.1-pro-preview,high,91,74,165
+gemini-3.5-flash-low,gemini,gemini-3.5-flash,low,97,80,177
+gemini-3.6-flash-low,gemini,gemini-3.6-flash,Not reported,89,79,168
+gemini-3.7-flash-medium,gemini,gemini-3.7-flash,medium,87,92,179
+gemma-4-31b-high,gemini,gemma-4-31b-it,high,87,72,159
+gpt-5.4-mini-none,openai,gpt-5.4-mini,none,90,71,161
+gpt-5.5-high,openai,gpt-5.5,high,89,72,161
+gpt-5.5-pro-med,openai-responses,gpt-5.5-pro,medium,86,76,162
+kimi-k2.6,openrouter,moonshotai/kimi-k2.6,medium,85,76,161
+opus-4.8-off,anthropic,claude-opus-4-8,think_off_effort_low,84,73,157
+opus-4.8-xhigh,anthropic,claude-opus-4-8,xhigh,86,72,158
+opus-5-high,anthropic,claude-opus-5,high,75,78,153
+sonnet-4.6-low,anthropic,claude-sonnet-4-6,low,93,0,93
+sonnet-5-low,anthropic,claude-sonnet-5,low,0,85,85

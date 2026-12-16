@@ -1,0 +1,15 @@
+color_figures/
+.runtime/
+.venv/
+.env*
+__pycache__/
+*.pyc
+*.pkl
+*.joblib
+*.log
+Prediction_Pipeline/data/
+Prediction_Pipeline/processed/
+Prediction_Pipeline/outputs/
+Prediction_Pipeline/results/
+Prediction_Pipeline/logs/
+Prediction_Pipeline/vendor/
